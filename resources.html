@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resources | DTU Entrepreneurship Club</title>
+  <meta name="description" content="Funding, programmes, tools and reading for founders at DTU.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">DTU</span>
+        <span>Entrepreneurship Club<small>Technical University of Denmark</small></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="resources.html" aria-current="page">Resources</a>
+        <a href="summit.html">Founders Summit</a>
+        <a class="btn" href="index.html#join">Join the club</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="res-title" style="padding:0">
+      <div class="wrap">
+        <h1 id="res-title">Resource hub</h1>
+        <p>Funding, programmes, tools and reading for founders at DTU. Filter by what you need, or search.</p>
+        <input class="search" type="search" id="q" placeholder="Search resources" aria-label="Search resources">
+      </div>
+    </section>
+
+    <section aria-label="Resources">
+      <div class="wrap">
+        <div class="filters">
+          <div class="filter-group" id="f-cat" role="group" aria-label="Category"><span>Category</span></div>
+          <div class="filter-group" id="f-aud" role="group" aria-label="Who it's for"><span>For</span></div>
+        </div>
+        <p class="result-count" id="count" aria-live="polite"></p>
+        <div class="res-grid" id="list"></div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-label="Suggest a resource">
+      <div class="wrap">
+        <h2>Know something that should be on this list?</h2>
+        <div class="btn-row">
+          <a class="btn btn-light" href="mailto:hello@example.com?subject=Resource%20suggestion">Suggest a resource</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><span class="brand-mark">DTU</span><span>Entrepreneurship Club</span></a>
+          <p class="footer-tag">The student-run entrepreneurship club at the Technical University of Denmark.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="summit.html">Founders Summit</a></li>
+            <li><a href="index.html#join">Join the club</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="#" data-placeholder="Instagram">Instagram</a></li>
+            <li><a href="#" data-placeholder="LinkedIn">LinkedIn</a></li>
+            <li><a href="mailto:hello@example.com">Email</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Find us</h4>
+          <address>Technical University of Denmark<br>Anker Engelunds Vej 1<br>2800 Kongens Lyngby, Denmark</address>
+        </div>
+      </div>
+      <div class="footer-base">
+        <span>© <span data-year>2026</span> DTU Entrepreneurship Club. Student-run, not an official DTU body.</span>
+        <a href="https://www.dtu.dk/" target="_blank" rel="noopener">dtu.dk</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+  <script src="assets/resources.js"></script>
+</body>
+</html>
