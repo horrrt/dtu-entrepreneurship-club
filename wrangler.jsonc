@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "dtu-entrepreneurship-club",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  "routes": [
+    { "pattern": "dtuentrepreneurs.com", "custom_domain": true },
+    { "pattern": "www.dtuentrepreneurs.com", "custom_domain": true }
+  ]
+}

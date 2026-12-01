@@ -34,8 +34,12 @@ Then open http://localhost:8000.
 
 The header and footer are repeated in each HTML file. If you change one, change it in all three files.
 
-## Deploy to GitHub Pages
+## Deploy
 
-1. Push this folder to a GitHub repository.
-2. In the repository, open Settings → Pages and set the source to "Deploy from a branch". Pick `main` and `/ (root)`.
-3. The site goes live at `https://<user>.github.io/<repo>/`.
+The site runs on Cloudflare as a Worker that serves static files, at https://dtuentrepreneurs.com (and www). `wrangler.jsonc` holds the config; `.assetsignore` keeps the README and config out of the upload.
+
+To publish changes:
+
+```bash
+npx wrangler deploy
+```
