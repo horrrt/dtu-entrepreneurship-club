@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Mountain with a flag on the summit">
+<circle cx="440" cy="150" r="90" fill="#f6e3e1"/>
+<polygon points="350,120 545,380 300,380" fill="#a7b6d3"/>
+<polygon points="245,90 420,380 70,380" fill="#0b1d3a"/>
+<polygon points="245,90 268,128 256,120 245,134 233,120 222,128" fill="#fff"/>
+<line x1="245" y1="90" x2="245" y2="20" stroke="#0b1d3a" stroke-width="2"/>
+<polygon points="245,20 290,32 245,44" fill="#990000"/>
+<line x1="40" y1="380" x2="580" y2="380" stroke="#0b1d3a" stroke-width="2"/>
+</svg>

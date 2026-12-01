@@ -20,13 +20,16 @@ Then open http://localhost:8000.
 
 ## Before launch, replace the placeholders
 
+- **Logo:** the dashed "Logo" box in the header and footer of every page (`.logo-mark`). Swap in `<img src="assets/logo.svg" alt="">`.
+- **Partner logos:** the dashed "Partner logo" slots in the scrolling strip on `index.html`. Put logos in `assets/partners/`.
 - **Team:** names, roles, LinkedIn links and photos in the "Meet the team" section of `index.html`. Put photos in `assets/team/`.
+- **Event photo:** the striped "Event photo" box in the third "Where to start" card on `index.html`.
 - **Email:** `hello@example.com` appears on all three pages.
 - **Links marked `data-placeholder`:** the membership form, events calendar, Instagram, LinkedIn and ticket link. These currently point to `#`. To list them:
   ```bash
   grep -n data-placeholder *.html
   ```
-- **Summit:** the date, venue and speakers in `summit.html`.
+- **Summit:** the date, venue, attendee count and speakers in `summit.html` (marked TBD).
 - **Resources:** add or edit entries in the `RESOURCES` array in `assets/resources.js`.
 
 The header and footer are repeated in each HTML file. If you change one, change it in all three files.

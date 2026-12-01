@@ -1,85 +1,103 @@
-// Resource hub data. Add an entry: { name, url, desc, cat, aud: [...] }
-// cat: one of CATEGORIES. aud: any of AUDIENCES.
-const CATEGORIES = ["At DTU", "Funding", "Programmes", "Legal & admin", "Learn", "Tools", "Events"];
-const AUDIENCES = ["Founders", "Joiners", "Researchers"];
+// Resource hub data. Add an entry: { name, url, cat, aud: [...], tags: [...], dtu: true|false }
+// cat must be one of CATEGORIES. dtu: true marks DTU-related resources (the "DTU-related" filter).
+const CATEGORIES = ["Funding", "Accelerators & fellowships", "Legal", "Pitching", "Tools & data", "Learn", "At DTU"];
+const AUDIENCES = ["founders", "joiners", "investors"];
 
 const RESOURCES = [
-  { name: "DTU Skylab", url: "https://www.skylab.dtu.dk/", desc: "DTU's innovation hub: workshops, prototyping labs and student startup programmes.", cat: "At DTU", aud: ["Founders", "Researchers"] },
-  { name: "DTU Science Park", url: "https://www.scienceparken.dk/", desc: "Offices, labs and community for deep-tech startups next to campus.", cat: "At DTU", aud: ["Founders", "Researchers"] },
-  { name: "DTU Entrepreneurship", url: "https://www.entrepreneurship.dtu.dk/", desc: "DTU's courses and research on entrepreneurship and technology-based business.", cat: "At DTU", aud: ["Founders", "Researchers"] },
-  { name: "Innovation Fund Denmark", url: "https://innovationsfonden.dk/en", desc: "Public funding for research-based innovation, including the InnoBooster and InnoFounder programmes.", cat: "Funding", aud: ["Founders", "Researchers"] },
-  { name: "EIFO", url: "https://eifo.dk/en/", desc: "Denmark's Export and Investment Fund. Loans and co-investment for early-stage companies.", cat: "Funding", aud: ["Founders"] },
-  { name: "BioInnovation Institute", url: "https://www.bii.dk/", desc: "Venture lab and incubator for life-science startups in Copenhagen.", cat: "Programmes", aud: ["Founders", "Researchers"] },
-  { name: "Venture Cup", url: "https://www.venturecup.dk/", desc: "Nationwide startup competition for students in Denmark.", cat: "Programmes", aud: ["Founders"] },
-  { name: "Y Combinator", url: "https://www.ycombinator.com/apply", desc: "Silicon Valley accelerator. Applications open several times a year.", cat: "Programmes", aud: ["Founders"] },
-  { name: "Antler", url: "https://www.antler.co/", desc: "Day-zero investor that runs a co-founder matching programme in Copenhagen.", cat: "Programmes", aud: ["Founders", "Joiners"] },
-  { name: "Virk.dk", url: "https://virk.dk/", desc: "Register a Danish company, get a CVR number and handle VAT.", cat: "Legal & admin", aud: ["Founders"] },
-  { name: "Startup Denmark", url: "https://www.startupdenmark.info/", desc: "Residence scheme for non-EU founders who want to build in Denmark.", cat: "Legal & admin", aud: ["Founders"] },
-  { name: "YC SAFE documents", url: "https://www.ycombinator.com/documents", desc: "Standard early-stage investment documents and how they work.", cat: "Legal & admin", aud: ["Founders"] },
-  { name: "YC Startup School", url: "https://www.startupschool.org/", desc: "Free online course on starting a company, plus a co-founder matching tool.", cat: "Learn", aud: ["Founders", "Joiners"] },
-  { name: "Paul Graham essays", url: "https://paulgraham.com/articles.html", desc: "Short essays on ideas, fundraising and growth. Start with \"How to Get Startup Ideas\".", cat: "Learn", aud: ["Founders", "Joiners"] },
-  { name: "The Mom Test", url: "https://www.momtestbook.com/", desc: "How to run customer interviews that tell you something true.", cat: "Learn", aud: ["Founders"] },
-  { name: "Stripe Atlas guides", url: "https://stripe.com/guides/atlas", desc: "Practical guides on incorporation, pricing and fundraising.", cat: "Learn", aud: ["Founders"] },
-  { name: "The Hub", url: "https://thehub.io/", desc: "Nordic startup jobs board. Find a role at an early-stage company.", cat: "Tools", aud: ["Joiners"] },
-  { name: "Crunchbase", url: "https://www.crunchbase.com/", desc: "Look up companies, funding rounds and investors.", cat: "Tools", aud: ["Founders", "Joiners"] },
-  { name: "TechBBQ", url: "https://techbbq.org/", desc: "Copenhagen's large annual startup and tech summit. Volunteer tickets usually available.", cat: "Events", aud: ["Founders", "Joiners"] },
-  { name: "Slush", url: "https://slush.org/", desc: "Helsinki startup conference with a big student volunteer programme.", cat: "Events", aud: ["Founders", "Joiners"] },
+  { name: "Innovation Fund Denmark: InnoFounder", url: "https://innovationsfonden.dk/en/p/innofounder", cat: "Funding", aud: ["founders"], tags: ["Danish funding", "Grants"] },
+  { name: "Innovation Fund Denmark: InnoBooster", url: "https://innovationsfonden.dk/en/p/innobooster", cat: "Funding", aud: ["founders"], tags: ["Danish funding", "Grants"] },
+  { name: "EIFO (Export and Investment Fund of Denmark)", url: "https://eifo.dk/en/", cat: "Funding", aud: ["founders", "investors"], tags: ["Danish funding"] },
+  { name: "DTU Skylab Funding", url: "https://www.skylab.dtu.dk/", cat: "Funding", aud: ["founders"], tags: ["DTU-related funding", "DTU resource"], dtu: true },
+  { name: "Y Combinator", url: "https://www.ycombinator.com/apply", cat: "Accelerators & fellowships", aud: ["founders"], tags: ["Accelerator"] },
+  { name: "Antler", url: "https://www.antler.co/", cat: "Accelerators & fellowships", aud: ["founders", "joiners"], tags: ["Co-founder matching"] },
+  { name: "BioInnovation Institute", url: "https://www.bii.dk/", cat: "Accelerators & fellowships", aud: ["founders"], tags: ["Life science", "Incubator"] },
+  { name: "Venture Cup", url: "https://www.venturecup.dk/", cat: "Accelerators & fellowships", aud: ["founders"], tags: ["Competition", "Students"] },
+  { name: "Virk.dk: start a company", url: "https://virk.dk/", cat: "Legal", aud: ["founders"], tags: ["Company registration", "Denmark"] },
+  { name: "Startup Denmark", url: "https://www.startupdenmark.info/", cat: "Legal", aud: ["founders"], tags: ["Visa", "Non-EU founders"] },
+  { name: "YC SAFE documents", url: "https://www.ycombinator.com/documents", cat: "Legal", aud: ["founders", "investors"], tags: ["Fundraising docs"] },
+  { name: "Sequoia: writing a business plan", url: "https://www.sequoiacap.com/article/writing-a-business-plan/", cat: "Pitching", aud: ["founders"], tags: ["Pitch deck"] },
+  { name: "YC: how to pitch your company", url: "https://www.ycombinator.com/library/4b-how-to-pitch-your-company", cat: "Pitching", aud: ["founders"], tags: ["Pitch deck"] },
+  { name: "Crunchbase", url: "https://www.crunchbase.com/", cat: "Tools & data", aud: ["founders", "joiners", "investors"], tags: ["Market data"] },
+  { name: "The Hub", url: "https://thehub.io/", cat: "Tools & data", aud: ["joiners"], tags: ["Nordic startup jobs"] },
+  { name: "YC Startup School", url: "https://www.startupschool.org/", cat: "Learn", aud: ["founders", "joiners"], tags: ["Course", "Co-founder matching"] },
+  { name: "Paul Graham essays", url: "https://paulgraham.com/articles.html", cat: "Learn", aud: ["founders", "joiners", "investors"], tags: ["Reading"] },
+  { name: "The Mom Test", url: "https://www.momtestbook.com/", cat: "Learn", aud: ["founders"], tags: ["Customer discovery", "Book"] },
+  { name: "Stripe Atlas guides", url: "https://stripe.com/guides/atlas", cat: "Learn", aud: ["founders"], tags: ["Guides"] },
+  { name: "DTU Skylab", url: "https://www.skylab.dtu.dk/", cat: "At DTU", aud: ["founders", "joiners"], tags: ["DTU resource", "Prototyping"], dtu: true },
+  { name: "DTU Science Park", url: "https://www.scienceparken.dk/", cat: "At DTU", aud: ["founders"], tags: ["DTU resource", "Office space"], dtu: true },
+  { name: "DTU Entrepreneurship", url: "https://www.entrepreneurship.dtu.dk/", cat: "At DTU", aud: ["founders", "joiners"], tags: ["DTU resource", "Courses"], dtu: true },
 ];
 
-const state = { cat: null, aud: null, q: "" };
+const state = { cat: null, scope: "all", aud: null, q: "" };
 const $ = (s) => document.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
-function chips(container, values, key) {
-  const all = document.createElement("button");
-  all.className = "chip"; all.textContent = "All"; all.setAttribute("aria-pressed", "true");
-  container.appendChild(all);
-  const buttons = [all];
-  values.forEach((v) => {
-    const b = document.createElement("button");
-    b.className = "chip"; b.textContent = v; b.setAttribute("aria-pressed", "false");
-    container.appendChild(b); buttons.push(b);
+function matches(r, ignoreCat) {
+  const q = state.q.toLowerCase();
+  return (ignoreCat || !state.cat || r.cat === state.cat) &&
+    (state.scope === "all" || r.dtu) &&
+    (!state.aud || r.aud.includes(state.aud)) &&
+    (!q || [r.name, r.cat, ...r.tags].join(" ").toLowerCase().includes(q));
+}
+
+function buildBrowse() {
+  const ul = $("#browse"); ul.replaceChildren();
+  const pool = RESOURCES.filter((r) => matches(r, true));
+  [["All resources", null], ...CATEGORIES.map((c) => [c, c])].forEach(([label, value]) => {
+    const li = el("li"); const b = el("button");
+    b.setAttribute("aria-pressed", String(state.cat === value));
+    b.append(label, el("span", null, String(value ? pool.filter((r) => r.cat === value).length : pool.length)));
+    b.addEventListener("click", () => { state.cat = value; render(); });
+    li.appendChild(b); ul.appendChild(li);
   });
-  buttons.forEach((b, i) =>
-    b.addEventListener("click", () => {
-      state[key] = i === 0 ? null : values[i - 1];
-      buttons.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-      render();
-    })
-  );
+}
+
+function pills(container, options, key) {
+  options.forEach(([label, value]) => {
+    const b = el("button", null, label);
+    b.addEventListener("click", () => { state[key] = value; render(); });
+    b.dataset.value = String(value);
+    container.appendChild(b);
+  });
+}
+function syncPills(container, key) {
+  container.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.value === String(state[key]))));
 }
 
 function render() {
-  const q = state.q.toLowerCase();
-  const items = RESOURCES.filter(
-    (r) =>
-      (!state.cat || r.cat === state.cat) &&
-      (!state.aud || r.aud.includes(state.aud)) &&
-      (!q || (r.name + " " + r.desc).toLowerCase().includes(q))
-  );
+  buildBrowse();
+  syncPills($("#scope"), "scope");
+  syncPills($("#audience"), "aud");
+  const items = RESOURCES.filter((r) => matches(r));
   $("#count").textContent = `${items.length} of ${RESOURCES.length} resources`;
-  const list = $("#list");
-  list.replaceChildren();
+  const list = $("#list"); list.replaceChildren();
   if (!items.length) {
-    const e = document.createElement("p");
-    e.className = "empty";
-    e.textContent = "Nothing matches these filters. Clear a filter or try a shorter search.";
-    list.appendChild(e);
+    list.appendChild(el("p", "empty", "No resources match. Clear a filter or try a shorter search."));
     return;
   }
-  items.forEach((r) => {
-    const a = document.createElement("a");
-    a.className = "res"; a.href = r.url; a.target = "_blank"; a.rel = "noopener";
-    const h = document.createElement("h3"); h.textContent = r.name;
-    const p = document.createElement("p"); p.textContent = r.desc;
-    const m = document.createElement("div"); m.className = "meta";
-    const c = document.createElement("span"); c.className = "cat"; c.textContent = r.cat; m.appendChild(c);
-    r.aud.forEach((x) => { const s = document.createElement("span"); s.textContent = x; m.appendChild(s); });
-    a.append(h, p, m);
-    list.appendChild(a);
+  CATEGORIES.forEach((cat) => {
+    const group = items.filter((r) => r.cat === cat);
+    if (!group.length) return;
+    const g = el("div", "res-group");
+    const head = el("div", "res-group-head");
+    head.append(el("h2", "h3", cat), el("span", null, String(group.length)));
+    g.appendChild(head);
+    group.forEach((r) => {
+      const row = el("div", "res-row");
+      const left = el("div");
+      const a = el("a", null, r.name); a.href = r.url; a.target = "_blank"; a.rel = "noopener";
+      left.append(a, el("div", "aud", "For " + r.aud.join(", ")));
+      const tags = el("div", "tags");
+      r.tags.forEach((t) => tags.appendChild(el("span", "tag", t)));
+      tags.appendChild(el("span", "tag cat", r.cat));
+      row.append(left, tags);
+      g.appendChild(row);
+    });
+    list.appendChild(g);
   });
 }
 
-chips($("#f-cat"), CATEGORIES, "cat");
-chips($("#f-aud"), AUDIENCES, "aud");
+pills($("#scope"), [["All", "all"], ["DTU-related", "dtu"]], "scope");
+pills($("#audience"), [["All", null], ...AUDIENCES.map((a) => [a[0].toUpperCase() + a.slice(1), a])], "aud");
 $("#q").addEventListener("input", (e) => { state.q = e.target.value.trim(); render(); });
 render();
