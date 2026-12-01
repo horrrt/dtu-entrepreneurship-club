@@ -1,4 +1,4 @@
-# DTU Entrepreneurship Club website
+# DTU Entrepreneurs Club website
 
 This is a static site with no build step, made to be hosted on GitHub Pages.
 
@@ -20,7 +20,6 @@ Then open http://localhost:8000.
 
 ## Before launch, replace the placeholders
 
-- **Logo:** the dashed "Logo" box in the header and footer of every page (`.logo-mark`). Swap in `<img src="assets/logo.svg" alt="">`.
 - **Partner logos:** the dashed "Partner logo" slots in the scrolling strip on `index.html`. Put logos in `assets/partners/`.
 - **Team:** names, roles, LinkedIn links and photos in the "Meet the team" section of `index.html`. Put photos in `assets/team/`.
 - **Event photo:** the striped "Event photo" box in the third "Where to start" card on `index.html`.
