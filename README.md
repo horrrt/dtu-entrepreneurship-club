@@ -18,18 +18,24 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000.
 
-## Before launch, replace the placeholders
+## Unfinished content is hidden
 
-- **Partner logos:** the dashed "Partner logo" slots in the scrolling strip on `index.html`. Put logos in `assets/partners/`.
-- **Team:** names, roles, LinkedIn links and photos in the "Meet the team" section of `index.html`. Put photos in `assets/team/`.
-- **Event photo:** the striped "Event photo" box in the third "Where to start" card on `index.html`.
-- **Email:** `hello@example.com` appears on all three pages.
-- **Links marked `data-placeholder`:** the membership form, events calendar, Instagram, LinkedIn and ticket link. These currently point to `#`. To list them:
-  ```bash
-  grep -n data-placeholder *.html
-  ```
-- **Summit:** the date, venue, attendee count and speakers in `summit.html` (marked TBD).
-- **Resources:** add or edit entries in the `RESOURCES` array in `assets/resources.js`.
+Anything that still needs real data has a `data-placeholder="..."` attribute saying what it needs, and the stylesheet hides it. Nothing marked this way shows on the live site. To list everything that's waiting:
+
+```bash
+grep -n data-placeholder *.html
+```
+
+To show a part, fill in the real content, then delete its `data-placeholder` attribute. What's hidden right now:
+
+- **Home:** the partner logo strip, the "Meet the team" section, the founder intake and events cards, and the "Join the club", events, Instagram and LinkedIn buttons.
+- **Every page:** the "Join the club" header button, the footer social icons and Connect column, and every `hello@example.com` link.
+- **Summit:** the Summit site buttons, the attendee and keynote counts, the speakers section and the closing call to action.
+- **Resources:** the "Contribute a resource" and "Submit your info" buttons.
+
+Once "Join the club" and the events link on the home page are real, delete the stand-in "Browse the resource hub" and "About the Startup Summit" buttons next to them.
+
+To add resources, edit the `RESOURCES` array in `assets/resources.js`.
 
 The header and footer are repeated in each HTML file. If you change one, change it in all three files.
 
