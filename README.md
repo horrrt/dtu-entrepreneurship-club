@@ -38,7 +38,12 @@ The header and footer are repeated in each HTML file. If you change one, change 
 
 The site runs on Cloudflare as a Worker that serves static files, at https://dtuentrepreneurs.com (and www). `wrangler.jsonc` holds the config; `.assetsignore` keeps the README and config out of the upload.
 
-To publish changes:
+Pushing to `main` deploys automatically through GitHub Actions (`.github/workflows/deploy.yml`). The workflow needs:
+
+- the repository variable `CLOUDFLARE_ACCOUNT_ID` (already set)
+- the repository secret `CLOUDFLARE_API_TOKEN`: a Cloudflare API token made from the "Edit Cloudflare Workers" template
+
+To deploy by hand instead, run:
 
 ```bash
 npx wrangler deploy
