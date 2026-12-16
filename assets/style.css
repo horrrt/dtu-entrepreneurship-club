@@ -187,7 +187,7 @@ a { color: inherit; }
 .card p { color: var(--slate); margin: 1.2rem 0 2rem; flex: 1; }
 @media (max-width: 1000px) { .cards { grid-template-columns: 1fr; max-width: 560px; } }
 
-/* ---------- Dark call-out (partner, flagship) ---------- */
+/* ---------- Dark call-out (partner, programs) ---------- */
 .sponsor .h2 { font-size: clamp(2.6rem, 4.6vw, 4.2rem); line-height: 1.05; }
 .sponsor .lede { max-width: 50ch; font-size: 1.12rem; }
 .sponsor .eyebrow.perks { margin: 3.5rem 0 1rem; }
