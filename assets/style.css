@@ -142,6 +142,7 @@ a { color: inherit; }
   .logo-stack { font-size: 9.5px; letter-spacing: .14em; }
   .btn-apply { padding: 0 .85rem; font-size: 13.5px; }
 }
+@media (max-width: 340px) { .site-header .logo-text { display: none; } }
 
 /* ---------- Mobile menu ---------- */
 .mnav { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; background: var(--paper-warm); overflow-y: auto; overscroll-behavior: contain; }
@@ -230,9 +231,9 @@ body.menu-open { overflow: hidden; }
 }
 
 /* ---------- Split (vision, resource hub) ---------- */
-.split { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 5rem; align-items: center; }
 .split .lede { max-width: 52ch; }
-.split .geo { max-width: 548px; }
+.split .geo { max-width: min(100%, 548px); }
 @media (max-width: 900px) { .split { grid-template-columns: minmax(0, 1fr); gap: 3rem; } .split .geo { width: 100%; max-width: 420px; } }
 .split-compact { grid-template-columns: 220px minmax(0, 1fr); gap: 4rem; }
 .split-compact .geo { max-width: 220px; }
