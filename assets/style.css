@@ -234,6 +234,16 @@ body.menu-open { overflow: hidden; }
 .card .eyebrow { margin-bottom: .55rem; }
 .card .h3 { font-size: 1.55rem; line-height: 1.15; }
 .card p:not(.eyebrow) { color: var(--slate); font-size: 15px; line-height: 1.5; margin: .7rem 0 1.1rem; flex: 1; }
+
+/* Newsletter (home) */
+.newsletter { margin-top: 1rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; padding: 1.6rem 1.8rem; background: var(--paper-warm); border: 1px solid var(--ink); }
+.newsletter .eyebrow { margin: 0 0 .45rem; }
+.newsletter .h3 { font-size: 1.55rem; }
+.newsletter p:not(.eyebrow) { color: var(--slate); font-size: 15px; line-height: 1.5; margin: .5rem 0 0; max-width: 62ch; }
+.newsletter .btn { flex-shrink: 0; }
+@media (max-width: 760px) {
+  .newsletter { flex-direction: column; align-items: flex-start; padding: 1.4rem; }
+}
 @media (max-width: 760px) { .cards { grid-template-columns: 1fr; max-width: 520px; margin-inline: auto; } }
 
 /* ---------- Dark call-out (partner, programs) ---------- */
@@ -243,6 +253,14 @@ body.menu-open { overflow: hidden; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--ink-950); color: #f4eee5; }
+.footer-news { border-bottom: 1px solid rgba(255,255,255,.15); }
+.footer-news .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; padding-block: 3rem; }
+.footer-news h4 { margin-bottom: .8rem; }
+.footer-news-text { font-family: var(--serif); font-weight: 300; font-size: 1.2rem; line-height: 1.35; color: var(--sand-light); max-width: 52ch; margin: 0; }
+.footer-news .btn { flex-shrink: 0; }
+@media (max-width: 760px) {
+  .footer-news .wrap { flex-direction: column; align-items: flex-start; padding-block: 2.5rem; }
+}
 .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; padding-block: 5rem 5rem; }
 .footer-grid > div + div { border-left: 1px solid rgba(255,255,255,.15); padding-left: 2rem; }
 .footer-tag { font-family: var(--serif); font-weight: 300; font-size: 1.2rem; line-height: 1.35; color: var(--sand-light); max-width: 28ch; margin: 1.6rem 0 1.4rem; }
