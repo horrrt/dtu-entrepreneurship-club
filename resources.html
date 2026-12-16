@@ -19,15 +19,40 @@
       <a class="logo" href="index.html" aria-label="DTU Entrepreneurs Club home">
         <span class="logo-icon" aria-hidden="true"></span><span class="logo-text">DTU Entrepreneurs Club</span>
       </a>
-      <nav class="nav" id="nav" aria-label="Main">
+      <nav class="nav" aria-label="Main">
         <a href="index.html">Home</a>
+        <a href="index.html#who">About</a>
         <a href="programs.html">Programs</a>
         <a href="resources.html" aria-current="page">Resources</a>
       </nav>
-      <a class="btn btn-outline header-cta" href="https://band-pilot-29d.notion.site/438ce7824c7681df8f29f67dd3dfea1f?pvs=105" target="_blank" rel="noopener">Join the club</a>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <div class="nav-actions">
+        <a class="btn btn-apply" href="https://band-pilot-29d.notion.site/438ce7824c7681df8f29f67dd3dfea1f?pvs=105" target="_blank" rel="noopener">Apply to join</a>
+        <button type="button" class="menu-btn" id="menu-open" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+      </div>
     </div>
   </header>
+
+  <div class="mnav" id="mnav" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+    <div class="wrap">
+      <div class="mnav-top">
+        <a class="logo" href="index.html" aria-label="DTU Entrepreneurs Club home">
+          <span class="logo-icon" aria-hidden="true"></span><span class="logo-text">DTU Entrepreneurs Club</span>
+        </a>
+        <button type="button" class="menu-btn" id="menu-close" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <ul class="mnav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#who">About</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="resources.html" aria-current="page">Resources</a></li>
+        <li><a href="index.html#partner">Partner with us</a></li>
+      </ul>
+    </div>
+    <div class="wrap mnav-foot">
+      <a class="btn btn-apply" href="https://band-pilot-29d.notion.site/438ce7824c7681df8f29f67dd3dfea1f?pvs=105" target="_blank" rel="noopener">Apply to join</a>
+      <p class="mnav-note">A student-run community at the Technical University of Denmark.</p>
+    </div>
+  </div>
 
   <main id="main">
 
@@ -82,9 +107,10 @@
         <h4>Pages</h4>
         <ul>
           <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#who">About</a></li>
           <li><a href="programs.html">Programs</a></li>
           <li><a href="resources.html">Resources</a></li>
-          <li><a href="https://band-pilot-29d.notion.site/438ce7824c7681df8f29f67dd3dfea1f?pvs=105" target="_blank" rel="noopener">Join the club</a></li>
+          <li><a href="https://band-pilot-29d.notion.site/438ce7824c7681df8f29f67dd3dfea1f?pvs=105" target="_blank" rel="noopener">Apply to join</a></li>
         </ul>
       </div>
       <div>
