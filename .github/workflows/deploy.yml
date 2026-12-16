@@ -19,4 +19,7 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          # wrangler-action@v3 installs Wrangler 3.90 by default, which cannot read
+          # wrangler.jsonc and fails with "Missing entry-point". Use Wrangler 4.
+          wranglerVersion: "4.175.0"
           command: deploy
