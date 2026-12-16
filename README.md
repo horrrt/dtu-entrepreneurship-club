@@ -20,7 +20,7 @@ Then open http://localhost:8000.
 
 ## Content
 
-The copy focuses on what the club offers, its vision and the programs it runs at a high level. It deliberately leaves out dated events, named people and contact details that are not set up yet. When the club has a public email, social accounts or a signup link, add them to the header, the footer and the "Partner with us" section.
+The copy focuses on what the club offers, its vision and the programs it runs at a high level. It deliberately leaves out dated events and named people. The public email is `contact@dtuentrepreneurs.com`; it appears in the footer of every page and in the "Partner with us" section.
 
 To add resources, edit the `RESOURCES` array in `assets/resources.js`.
 

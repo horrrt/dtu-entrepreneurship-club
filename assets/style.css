@@ -285,6 +285,8 @@ body.menu-open { overflow: hidden; }
 .site-footer ul a { text-decoration: none; font-size: 15.5px; }
 .site-footer ul a:hover { color: var(--sand); }
 .site-footer address { font-style: normal; font-size: 15.5px; line-height: 1.45; }
+.footer-email { display: inline-block; margin-top: .95rem; font-size: 15.5px; overflow-wrap: anywhere; }
+.footer-email:hover { color: var(--sand); }
 .footer-base { border-top: 1px solid rgba(255,255,255,.15); }
 .footer-base .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-block: 1.6rem; font-size: 13.5px; color: var(--sand-light); }
 .footer-base a { text-decoration: none; }
