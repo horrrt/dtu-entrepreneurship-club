@@ -175,6 +175,22 @@ body.menu-open { overflow: hidden; }
   .hero-art { justify-self: center; max-width: 420px; }
 }
 
+/* ---------- Who we are ---------- */
+.who { text-align: center; }
+.who .h2 { font-size: clamp(2.6rem, 4.6vw, 4.2rem); line-height: 1.05; max-width: 18ch; margin-inline: auto; }
+.who .lede { max-width: 62ch; margin-inline: auto; font-size: 1.15rem; }
+.who-goal { font-family: var(--serif); font-weight: 300; font-size: clamp(1.7rem, 2.8vw, 2.4rem); line-height: 1.2; letter-spacing: -.015em; max-width: 26ch; margin: 2.6rem auto 0; color: #f4eee5; }
+.pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 3.5rem; border-top: 1px solid rgba(255,255,255,.18); text-align: left; }
+.pillars > div { padding: 2.2rem 1.5rem 0 0; }
+.pillars > div + div { border-left: 1px solid rgba(255,255,255,.18); padding-left: 1.5rem; }
+.pillars .h3 { font-size: 1.9rem; margin-bottom: .8rem; color: #f4eee5; }
+.pillars p { margin: 0; color: var(--sand-light); font-size: 15px; line-height: 1.55; }
+.who .btn-row { justify-content: center; margin-top: 3rem; }
+@media (max-width: 760px) {
+  .pillars { grid-template-columns: 1fr; }
+  .pillars > div + div { border-left: 0; padding-left: 0; border-top: 1px solid rgba(255,255,255,.18); margin-top: 2rem; }
+}
+
 /* ---------- Bordered box grid (offer, partner perks) ---------- */
 .boxes { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--rule); }
 .boxes > * { padding: 2.2rem 1.5rem 2.6rem; }
