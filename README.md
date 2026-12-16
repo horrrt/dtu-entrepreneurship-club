@@ -8,8 +8,6 @@ This is a static site with no build step, made to be hosted on GitHub Pages.
 | Programs | `programs.html` |
 | Resource hub (filterable) | `resources.html` + `assets/resources.js` |
 
-`summit.html` only redirects to `programs.html`, so old links keep working.
-
 Styles live in `assets/style.css`, the mobile menu in `assets/main.js`.
 
 ## Run locally
