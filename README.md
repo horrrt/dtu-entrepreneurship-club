@@ -5,8 +5,10 @@ This is a static site with no build step, made to be hosted on GitHub Pages.
 | Page | File |
 | --- | --- |
 | Home | `index.html` |
+| Programs | `programs.html` |
 | Resource hub (filterable) | `resources.html` + `assets/resources.js` |
-| Founders Summit | `summit.html` |
+
+`summit.html` only redirects to `programs.html`, so old links keep working.
 
 Styles live in `assets/style.css`, the mobile menu in `assets/main.js`.
 
@@ -18,26 +20,13 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000.
 
-## Unfinished content is hidden
+## Content
 
-Anything that still needs real data has a `data-placeholder="..."` attribute saying what it needs, and the stylesheet hides it. Nothing marked this way shows on the live site. To list everything that's waiting:
-
-```bash
-grep -n data-placeholder *.html
-```
-
-To show a part, fill in the real content, then delete its `data-placeholder` attribute. What's hidden right now:
-
-- **Home:** the partner logo strip, the "Meet the team" section, the founder intake and events cards, and the "Join the club", events, Instagram and LinkedIn buttons.
-- **Every page:** the "Join the club" header button, the footer social icons and Connect column, and every `hello@example.com` link.
-- **Summit:** the Summit site buttons, the attendee and keynote counts, the speakers section and the closing call to action.
-- **Resources:** the "Contribute a resource" and "Submit your info" buttons.
-
-Once "Join the club" and the events link on the home page are real, delete the stand-in "Browse the resource hub" and "About the Startup Summit" buttons next to them.
+The copy focuses on what the club offers, its vision and the programs it runs at a high level. It deliberately leaves out dated events, named people and contact details that are not set up yet. When the club has a public email, social accounts or a signup link, add them to the header, the footer and the "Partner with us" section.
 
 To add resources, edit the `RESOURCES` array in `assets/resources.js`.
 
-The header and footer are repeated in each HTML file. If you change one, change it in all three files.
+The header and footer are repeated in each HTML file. If you change one, change it in every page (`index.html`, `programs.html`, `resources.html`, `404.html`).
 
 ## Deploy
 
