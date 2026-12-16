@@ -103,6 +103,8 @@ a { color: inherit; }
 }
 .logo-text { font-family: var(--brand); font-size: 15px; font-weight: 400; letter-spacing: .3em; text-transform: uppercase; white-space: nowrap; }
 @media (max-width: 520px) { .logo-text { font-size: 11px; letter-spacing: .2em; } .logo-icon { width: 40px; height: 30px; } }
+.logo-stack { display: flex; flex-direction: column; font-size: 12px; line-height: 1.12; letter-spacing: .28em; }
+.logo-stack > span { display: block; }
 .nav { display: flex; gap: 2.4rem; }
 .nav a { text-decoration: none; font-size: 14.5px; font-weight: 500; padding-block: .3rem; border-bottom: 2px solid transparent; }
 .nav a:hover { border-bottom-color: var(--rule); }
@@ -118,6 +120,7 @@ a { color: inherit; }
 @media (min-width: 901px) and (max-width: 1120px) {
   .nav { gap: 1.6rem; }
   .logo-text { font-size: 14px; letter-spacing: .22em; }
+  .logo-stack { font-size: 12px; letter-spacing: .26em; }
 }
 @media (max-width: 900px) {
   .nav { display: none; }
@@ -129,9 +132,15 @@ a { color: inherit; }
   .btn-apply { height: 42px; padding: 0 1.05rem; font-size: 14px; }
   .btn-apply::after { margin-left: .4rem; }
   .menu-btn { width: 42px; height: 42px; }
+  .logo-stack { font-size: 10.5px; letter-spacing: .2em; }
+  .logo { gap: .6rem; }
 }
 @media (max-width: 400px) {
-  .site-header .logo-text { display: none; }
+  .site-header .bar { padding-inline: 1rem; gap: .5rem; }
+  .logo { gap: .5rem; }
+  .logo-icon { width: 34px; height: 26px; }
+  .logo-stack { font-size: 9.5px; letter-spacing: .14em; }
+  .btn-apply { padding: 0 .85rem; font-size: 13.5px; }
 }
 
 /* ---------- Mobile menu ---------- */
