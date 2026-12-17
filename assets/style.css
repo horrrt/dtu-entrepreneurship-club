@@ -297,8 +297,16 @@ body.menu-open { overflow: hidden; }
   .footer-grid > div:nth-child(odd) { border-left: 0; padding-left: 0; }
 }
 @media (max-width: 560px) {
-  .footer-grid { grid-template-columns: 1fr; }
+  /* Phones: brand on top, Pages and Explore side by side, Contact below */
+  .footer-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem 1.5rem; padding-block: 3rem; }
   .footer-grid > div + div { border-left: 0; padding-left: 0; }
+  .footer-grid > div:first-child, .footer-grid > div:last-child { grid-column: 1 / -1; }
+  .footer-tag { margin: 1.2rem 0 1.2rem; }
+  .site-footer h4 { margin-bottom: 1.1rem; }
+  .site-footer ul { gap: .8rem; }
+  .site-footer .logo-text { font-size: 12px; letter-spacing: .22em; }
+  .footer-news .btn { width: 100%; }
+  .footer-base .wrap { flex-direction: column; gap: .5rem; padding-block: 1.4rem; }
 }
 
 /* ---------- Resources ---------- */
