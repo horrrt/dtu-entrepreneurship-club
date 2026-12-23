@@ -26,9 +26,13 @@ To add resources, edit the `RESOURCES` array in `assets/resources.js`.
 
 The header and footer are repeated in each HTML file. If you change one, change it in every page (`index.html`, `programs.html`, `resources.html`, `404.html`).
 
+## Principles and checks
+
+[`docs/PRODUCT.md`](docs/PRODUCT.md), [`docs/DESIGN.md`](docs/DESIGN.md) and [`docs/SECURITY.md`](docs/SECURITY.md) describe how the site should read, look and handle data. `node .claude/skills/verify/check.mjs` checks every page in a browser (it needs Playwright).
+
 ## Deploy
 
-The site runs on Cloudflare as a Worker that serves static files, at https://dtuentrepreneurs.com (and www). `wrangler.jsonc` holds the config; `.assetsignore` keeps the README and config out of the upload.
+The site runs on Cloudflare as a Worker that serves static files, at https://dtuentrepreneurs.com (and www). `wrangler.jsonc` holds the config; `.assetsignore` keeps the README, docs and config out of the upload.
 
 Pushing to `main` deploys automatically through GitHub Actions (`.github/workflows/deploy.yml`). The workflow needs:
 
