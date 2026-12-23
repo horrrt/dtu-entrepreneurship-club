@@ -22,7 +22,7 @@ const RESOURCES = [
   { name: "YC Startup School", url: "https://www.startupschool.org/", cat: "Learn", aud: ["founders", "joiners"], tags: ["Course", "Co-founder matching"] },
   { name: "Paul Graham essays", url: "https://paulgraham.com/articles.html", cat: "Learn", aud: ["founders", "joiners", "investors"], tags: ["Reading"] },
   { name: "The Mom Test", url: "https://www.momtestbook.com/", cat: "Learn", aud: ["founders"], tags: ["Customer discovery", "Book"] },
-  { name: "Stripe Atlas guides", url: "https://stripe.com/guides/atlas", cat: "Learn", aud: ["founders"], tags: ["Guides"] },
+  { name: "Stripe Atlas guides", url: "https://stripe.com/guides/atlas-guides", cat: "Learn", aud: ["founders"], tags: ["Guides"] },
   { name: "DTU Skylab", url: "https://www.skylab.dtu.dk/", cat: "At DTU", aud: ["founders", "joiners"], tags: ["DTU resource", "Prototyping"], dtu: true },
   { name: "DTU Science Park", url: "https://www.scienceparken.dk/", cat: "At DTU", aud: ["founders"], tags: ["DTU resource", "Office space"], dtu: true },
   { name: "DTU Entrepreneurship", url: "https://www.entrepreneurship.dtu.dk/", cat: "At DTU", aud: ["founders", "joiners"], tags: ["DTU resource", "Courses"], dtu: true },

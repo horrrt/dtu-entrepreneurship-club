@@ -192,7 +192,6 @@ body.menu-open { overflow: hidden; }
 .who { text-align: center; }
 .who .h2 { font-size: clamp(2.6rem, 4.6vw, 4.2rem); line-height: 1.05; max-width: 18ch; margin-inline: auto; }
 .who .lede { max-width: 62ch; margin-inline: auto; font-size: 1.15rem; }
-.who-goal { font-family: var(--serif); font-weight: 300; font-size: clamp(1.7rem, 2.8vw, 2.4rem); line-height: 1.2; letter-spacing: -.015em; max-width: 26ch; margin: 2.6rem auto 0; color: #f4eee5; }
 .pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 3.5rem; border-top: 1px solid rgba(255,255,255,.18); text-align: left; }
 .pillars > div { padding: 2.2rem 1.5rem 0 0; }
 .pillars > div + div { border-left: 1px solid rgba(255,255,255,.18); padding-left: 1.5rem; }
@@ -235,10 +234,6 @@ body.menu-open { overflow: hidden; }
 .split .lede { max-width: 52ch; }
 .split .geo { max-width: min(100%, 548px); }
 @media (max-width: 900px) { .split { grid-template-columns: minmax(0, 1fr); gap: 3rem; } .split .geo { width: 100%; max-width: 420px; } }
-.split-compact { grid-template-columns: 220px minmax(0, 1fr); gap: 4rem; }
-.split-compact .geo { max-width: 220px; }
-.split-compact .lede { max-width: 62ch; }
-@media (max-width: 900px) { .split-compact { grid-template-columns: 1fr; gap: 0; } .split-compact .geo { display: none; } }
 
 /* ---------- Program cards ---------- */
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
